@@ -1,0 +1,74 @@
+.about-container {
+  display: flex;
+  padding: 20px;
+}
+
+.sidebar {
+  width: 25%; /* Sidebar width */
+  padding-right: 20px; /* Spacing between sidebar and content */
+  text-align: center; /* Center-align the text */
+}
+
+.profile-pic {
+  width: 230px; /* Small passport size */
+  height: 310px; /* Keep aspect ratio */
+  border-radius: 10%; /* Circular image */
+  margin-bottom: 10px; /* Space below the image */
+}
+
+.about-content {
+  flex: 1; /* Take up remaining space */
+  background: #f9f9f9; /* Light background for the content */
+  border-radius: 8px; /* Rounded corners */
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.about-content h2 {
+  margin-bottom: 20px;
+}
+
+.about-content p {
+  color: black; /* Normal text color */
+  margin-bottom: 15px;
+}
+
+/* Floating Back to Homepage Button */
+.floating-btn {
+  position: absolute;
+  top: 70px; /* Below the top navbar */
+  right: 20px;
+  background: #003366;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 992px) {
+  .sidebar {
+    width: 30%; /* Wider sidebar on medium devices */
+  }
+
+  .about-content {
+    padding: 15px; /* Reduced padding for the content */
+  }
+}
+
+@media (max-width: 576px) {
+  .sidebar {
+    width: 100%; /* Full width on small devices */
+    margin-bottom: 20px; /* Space below sidebar */
+  }
+
+  .profile-pic {
+    width: 80px; /* Smaller image on small devices */
+    height: 80px; /* Keep aspect ratio */
+  }
+
+  .floating-btn {
+    padding: 5px 10px; /* Smaller button padding */
+    font-size: 14px; /* Smaller font size */
+  }
+}

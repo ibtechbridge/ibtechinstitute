@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IB-TECH INSTITUTE OF LEARNING</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+</head>
+<body>
+  
+  <!-- Top Navbar -->
+  <div class="top-nav">
+    <div class="top-links">
+      <a href="#">Useful Links</a>
+      <a href="#">Stakeholders</a>
+      <a href="https://www.rsu.edu.ng/">Other Campuses</a>
+      <a href="https://tetfund.gov.ng/">TETFUND</a>
+      <a href="#">Sitemap</a>
+      <a href="https://www.facebook.com/share/16tDpzS1cY/?mibextid=wwXIfr"><i class="uil uil-facebook"></i></a>
+      <a href="https://www.instagram.com/ibtechbridge_?igsh=MTg1OWxsOWNhNTgwbA%3D%3D&utm_source=qr"><i class="uil uil-instagram"></i></a>
+      <a href="https://www.tiktok.com/@clintonibrahim1?_t=ZS-8zAbmvmNqMx&_r=1"><i class="uil uil-tiktok"></i></a>
+      <a href="#" class="donate-btn">Donations</a>
+    </div>
+  </div>
+
+  <!-- Main Navbar -->
+  <header>
+    <div class="logo">
+      <img src="img/logosmal.png" alt="University Logo">
+      <h1>IB-TECH INSTITUTE OF LEARNING</h1>
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="login.html">Login</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li class="dropdown">
+          <a href="#">E-Campus ▾</a>
+          <ul class="dropdown-menu">
+            <li class="dropdown">
+            <li><a href="#">Accommodation</a></li>
+            <li><a href="#">Payments</a></li>
+            <li><a href="#">Details</a></li>
+            <li><a href="#">Chat</a></li>
+            <li><a href="#">Requests</a></li>
+            <li><a href="#" class="dropout-btn">Dropout</a>
+                      <!-- Dropout Confirmation Modal -->
+            <div id="dropout-modal" class="modal">
+                <div class="modal-content">
+                    <span id="close-modal" class="close">&times;</span>
+                    <p>Are you sure you want to drop out?</p>
+                    <button id="proceed-btn">Proceed</button>
+                    <button id="cancel-btn">Cancel</button>
+                </div>
+            </div>
+            </li>
+          </ul>
+        </li>
+        <li><a href="results.html">Results</a></li>
+        <li><a href="admission.html">Admission</a></li>
+        <li class="dropdown">
+          <a href="#">Academics ▾</a>
+          <ul class="dropdown-menu">
+            <li class="dropdown">
+            <li><a href="faculty.html">Faculty</a></li>
+             <li><a href="programmes.html">Programmes</a></li>
+          </ul>
+        </li>
+        <li><a href="#" id="search-icon"><i class="uil uil-search"></i></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Search Overlay -->
+  <div id="search-overlay">
+    <span id="close-search"><i class="uil uil-times"></i></span>
+    <div class="search-box">
+      <input type="text" placeholder="Search...">
+      <button><i class="uil uil-search"></i></button>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <p>
+        The IB-TECH INSTITUTE OF LEARNING was established in 1943. It is located in Plot 23 Ibrahim Street, Airport Road, Ubima, Port Harcourt, Nigeria. IB-TECH INSTITUTE OF LEARNING is a personal university dedicated to academic excellence and innovation. The motto of the university is “Empowerment through Knowledge.”
+
+        With a staff strength of approximately 300 lectureres and 250 non academic staffs and a student population of over 402,302 students, the institute offers a diverse range of programs to meet the needs of its learners. The language of instruction at the institution is English.
+      </p>
+    </div>
+  </section>
+
+  <!-- Content Boxes -->
+  <section class="content-section">
+    <div class="content-box">
+        <h1> ADMISSION</h1>
+        The IB-TECH INSTITUTE OF LEARNING is excited to announce the opening of admissions for the 2025 academic year. Prospective students can apply for regular, part-time, and post-graduate programs starting from September 1st to November 30th. Join us in our commitment to academic excellence and innovation!
+    </div>
+    <div class="content-box">
+        <h1>YEAR ONE ORIENTATION</h1>
+        We invite all new students to our Orientation Day scheduled for september 15, 2025. This event will provide essential information about campus life, academic resources, and support services. Don't miss this opportunity to connect with fellow students and faculty!
+    </div>
+    <div class="content-box">
+        <h1> VACANCY </h1>
+        The IB-TECH INSTITUTE OF LEARNING is pleased to announce a Job Fair on December 20, 2025. Local employers will be on campus to meet with graduates and students seeking employment opportunities. Bring your resumes and be prepared for on-the-spot interviews!
+
+    </div>
+    <div class="content-box">
+        <h1> RESEARCH</h1>
+        The university will host its Annual Research Conference on March 10, 2025. Faculty and students are encouraged to submit their research papers for consideration. This is a great platform to showcase your work and collaborate with peers.
+        Stay tuned for more updates and events from the IB-TECH INSTITUTE OF LEARNING!
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-left">
+        <div class="logo">
+            <img src="img/footerlogo.png" alt="University Logo">
+        </div>
+        <p>IB-TECH INSTITUTE OF LEARNING</p>
+        <p>Email: info@agumainstitute.edu.ng</p>
+        <p>Phone: +234 913 633 4284</p>
+      </div>
+      <div class="footer-center">
+        <h4>Faculties</h4>
+        <ul>
+          <li>Faculty of Science</li>
+          <li>Faculty of Engineering</li>
+          <li>Faculty of Arts</li>
+          <li>Faculty of Social Sciences</li>
+          <li>Faculty of Management</li>
+          <li>Faculty of Education</li>
+          <li>Faculty of Law</li>
+        </ul>
+      </div>
+      <div class="footer-right">
+        <h4>Programmes</h4>
+        <ul>
+          <li>Regular</li>
+          <li>Part-Time</li>
+          <li>Post-Graduate</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; Aguma-Ibrahim Ezedinim 2025</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

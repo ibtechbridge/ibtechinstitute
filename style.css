@@ -1,0 +1,296 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* Top Nav */
+.top-nav {
+  background: #003366;
+  color: white;
+  padding: 8px 20px;
+}
+.top-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 15px;
+}
+.top-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    background: white;
+    list-style: none;
+    padding: 10px;
+    border: 1px solid #ddd;
+    z-index: 100;
+}
+
+.dropdown-menu li {
+    margin: 5px 0;
+}
+
+.dropdown-menu li .dropout-btn {
+    color: white; /* Change text color to white */
+    background: #d80505; /* Ensure the background color is consistent */
+    padding: 4px 10px; /* Keep padding for button */
+    border-radius: 4px; /* Maintain rounded corners */
+    text-decoration: none; /* Remove underline */
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.donate-btn {
+  background: #ff6600;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+
+/* Main Navbar */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f8f8f8;
+  padding: 10px 20px;
+  border-bottom: 1px solid #ddd;
+  flex-wrap: wrap;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logo img {
+  width: 40px;
+  height: 40px;
+}
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  flex-wrap: wrap;
+}
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+.nav-links li {
+  position: relative;
+}
+.dropdown-menu, .dropdown-submenu {
+  display: none;
+  position: absolute;
+  background: white;
+  list-style: none;
+  padding: 10px;
+  border: 1px solid #ddd;
+  z-index: 100;
+}
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+.dropdown-menu li {
+  margin: 5px 0;
+}
+.dropdown-menu li .dropdown-submenu {
+  left: 100%;
+  top: 0;
+}
+.dropdown:hover .dropdown-menu li:hover .dropdown-submenu {
+  display: block;
+}
+
+/* Search Overlay */
+#search-overlay {
+  display: none;
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.8);
+  z-index: 200;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+#close-search {
+  position: absolute;
+  top: 20px;
+  right: 40px;
+  color: white;
+  font-size: 30px;
+  cursor: pointer;
+}
+.search-box {
+  display: flex;
+  gap: 10px;
+}
+.search-box input {
+  padding: 10px;
+  width: 300px;
+}
+.search-box button {
+  padding: 10px;
+  background: #003366;
+  color: white;
+  border: none;
+}
+
+/* Hero Section */
+.hero {
+  background: url(img/bgs.jpg) no-repeat center center/cover;
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+.hero-text {
+  background: rgba(0,0,0,0.6);
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* Content Section */
+.content-section {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+  padding: 40px;
+}
+.content-box {
+  background: #f8f8f8;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  border-radius: 8px;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: white;
+}
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.footer-top ul {
+  list-style: none;
+}
+.footer-top li {
+  margin: 5px 0;
+}
+.footer-bottom {
+  background: #111;
+  text-align: center;
+  padding: 10px;
+}
+
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed;
+    z-index: 1000; /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    overflow: auto; /* Enable scroll if needed */
+    background-color: rgba(0, 0, 0, 0.7); /* Black with transparency */
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 15% auto; /* 15% from the top and centered */
+    padding: 20px;
+    border: 1px solid #888;
+    width: 300px; /* Could be more or less, depending on screen size */
+    text-align: center;
+    border-radius: 8px;
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+}
+
+/* ========================= */
+/* RESPONSIVE STYLES */
+/* ========================= */
+
+/* Medium devices (tablets, 768px and below) */
+@media (max-width: 992px) {
+  .nav-links {
+    gap: 15px;
+    font-size: 14px;
+  }
+  .content-section {
+    grid-template-columns: repeat(2,1fr);
+  }
+  .hero {
+    padding: 60px 15px;
+  }
+}
+
+/* Small devices (phones, 576px and below) */
+@media (max-width: 576px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .nav-links {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .content-section {
+    grid-template-columns: 1fr;
+  }
+  .hero {
+    padding: 40px 10px;
+  }
+  .hero-text {
+    font-size: 14px;
+  }
+  .top-links {
+    justify-content: center;
+    gap: 10px;
+    font-size: 12px;
+  }
+  .footer-top {
+    flex-direction: column;
+    text-align: center;
+  }
+}

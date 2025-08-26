@@ -1,0 +1,79 @@
+.admissions-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+h2 {
+  margin-bottom: 30px;
+}
+
+.programs-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.program-card {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 15px;
+  width: 300px; /* Fixed width for better alignment */
+  text-align: center;
+}
+
+.program-card a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #003366; /* Link color */
+}
+
+.apply-container {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.apply-btn {
+  background: #003366;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.back-home {
+  display: inline-block;
+  margin-top: 30px;
+  background: #003366;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 992px) {
+  .program-card {
+    width: 80%; /* Wider on medium devices */
+  }
+}
+
+@media (max-width: 576px) {
+  .program-card {
+    width: 100%; /* Full width on small devices */
+    padding: 10px; /* Reduced padding */
+  }
+
+  .apply-btn {
+    padding: 8px 16px; /* Smaller button padding */
+  }
+
+  .back-home {
+    padding: 5px 10px; /* Smaller button padding */
+    font-size: 14px; /* Smaller font size */
+  }
+}
